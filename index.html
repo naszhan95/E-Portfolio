@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="CSA30203 e-portfolio for Ahmad Nazhan Bin Abdul Malek, aspiring SOC Analyst."
+    />
+    <title>AHMAD NAZHAN BIN ABDUL MALEK | Network Security Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="portfolio-shell" id="top">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-shade" aria-hidden="true"></div>
+
+      <section class="profile-stage" aria-labelledby="profile-name">
+        <img
+          class="profile-photo"
+          src="./assets/profile-nazhan.jpg"
+          alt="Ahmad Nazhan Bin Abdul Malek"
+        />
+
+        <p class="course-label">CSA30203 Special Topics in Network Security - Individual E-Portfolio</p>
+        <h1 id="profile-name">AHMAD NAZHAN BIN ABDUL MALEK</h1>
+        <p class="profile-subtitle">
+          Bachelor of Computer Science (Computer Network Security) with Honours
+        </p>
+        <p class="profile-focus">
+          Network Security | Incident Response | Packet Analysis
+        </p>
+
+        <ul class="profile-chips" aria-label="Profile highlights">
+          <li>Malaysia</li>
+          <li>No. Matric: 078037</li>
+          <li>Target Role: SOC Analyst</li>
+          <li>Tools: Wireshark, Nmap, Linux</li>
+          <li>Dream Company: CyberSecurity Malaysia</li>
+        </ul>
+        <div class="social-actions" aria-label="Social profile links">
+<a
+  class="circle-action"
+  href="https://www.linkedin.com/in/ahmad-nazhan-7b9434242"
+  target="_blank"
+  rel="noopener"
+>
+  <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+    <path d="M4.98 3.5C4.98 4.88 3.86 6 2.48 6S0 4.88 0 3.5 1.12 1 2.48 1s2.5 1.12 2.5 2.5zM0.5 8h4V24h-4V8zm7 0h3.8v2.2h.1c.5-1 1.8-2.2 3.8-2.2 4 0 4.8 2.6 4.8 6V24h-4v-7c0-1.7 0-3.9-2.4-3.9s-2.8 1.9-2.8 3.8V24h-4V8z"/>
+  </svg>
+</a>
+<a
+  class="circle-action"
+  href="https://github.com/naszhan95"
+  target="_blank"
+  rel="noopener"
+>
+  <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+    <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2.2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.6-1.3-1.6-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.2 1.9 1.2 1.1 1.9 2.9 1.4 3.6 1.1.1-.8.4-1.4.8-1.7-2.6-.3-5.4-1.3-5.4-5.9 0-1.3.5-2.4 1.2-3.3-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.4 1.2 1-.3 2-.4 3-.4s2 .1 3 .4c2.4-1.5 3.4-1.2 3.4-1.2.7 1.7.3 2.9.1 3.2.8.9 1.2 2 1.2 3.3 0 4.6-2.8 5.6-5.5 5.9.4.4.9 1.1.9 2.3v3.4c0 .3.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.65 18.35.5 12 .5z"/>
+  </svg>
+</a>
+
+        <a
+          class="resume-action"
+          href="./assets/ahmad-nazhan-resume.pdf"
+          download="ahmad-nazhan-resume.pdf"
+        >
+          <span class="resume-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="M12 3v12" />
+              <path d="m7 10 5 5 5-5" />
+              <path d="M5 21h14" />
+            </svg>
+          </span>
+          Download Resume
+        </a>
+      </section>
+
+      <div class="tab-divider" aria-hidden="true"></div>
+
+      <nav class="portfolio-tabs" aria-label="Portfolio sections">
+        <button type="button" data-open="exploration" aria-haspopup="dialog">Exploration</button>
+        <button type="button" data-open="skills" aria-haspopup="dialog">Skills</button>
+        <button type="button" data-open="development" aria-haspopup="dialog">Development</button>
+        <button type="button" data-open="projects" aria-haspopup="dialog">Projects</button>
+        <button type="button" data-open="certificates" aria-haspopup="dialog">Certificates</button>
+        <button type="button" data-open="reflection" aria-haspopup="dialog">Reflection</button>
+        <button type="button" data-open="contact" aria-haspopup="dialog">Contact</button>
+      </nav>
+    </main>
+
+    <div class="modal-shell" data-modal hidden>
+      <div class="modal-backdrop" data-close-modal></div>
+      <section class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button class="modal-close" type="button" data-close-modal aria-label="Close popup">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+         <line x1="18" y1="6" x2="6" y2="18"></line>
+       </svg>
+     </button>
+        <div class="modal-content" data-modal-content></div>
+      </section>
+    </div>
+
+    <template id="modal-exploration">
+      <p class="modal-kicker">Career Exploration</p>
+      <h2 id="modal-title">SOC Analyst Career Role</h2>
+      <div class="modal-rule"></div>
+      <img
+        class="modal-image"
+        src="./assets/career-role.png"
+        alt="career-role"
+      />
+      <p class="modal-lead">
+        I chose the SOC Analyst role because it connects directly with network security,
+        investigation, alert monitoring, and real incident response work.
+      </p>
+      <div class="modal-grid">
+        <article>
+          <h3>Job Responsibilities</h3>
+          <ul>
+            <li>Monitor SIEM, IDS/IPS, firewall, endpoint, and network alerts.</li>
+            <li>Analyze IP addresses, DNS logs, packet captures, and suspicious user activity.</li>
+            <li>Separate false positives from confirmed or high-risk incidents.</li>
+            <li>Escalate urgent cases and document investigation evidence clearly.</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Why It Matters</h3>
+          <p>
+            Modern organizations depend on online systems, cloud platforms, and secure
+            networks. A SOC Analyst helps detect phishing, malware, data leakage, and
+            possible intrusion before the impact becomes larger.
+          </p>
+        </article>
+      </div>
+    </template>
+
+<template id="modal-skills">
+  <p class="modal-kicker">Personal Skills Assessment</p>
+  <h2 id="modal-title">Current Skills vs Industry Requirements</h2>
+  <div class="modal-rule"></div>
+
+  <img
+    class="modal-image"
+    src="./assets/personal-skill-nazhan.png"
+    alt="personal-skill-nazhan"
+  />
+
+  <p class="modal-lead">
+    I have developed a foundation in networking, programming, and cybersecurity
+    through coursework, practical labs, and self-learning activities. However,
+    I recognize that industry-level SOC roles require deeper experience in SIEM
+    platforms, threat detection, incident response, and security monitoring.
+  </p>
+
+  <div class="skill-list">
+    <div>
+      <strong>Programming</strong>
+      <span>
+        Current Skill: Python, HTML, CSS, and JavaScript basics.<br />
+        Industry Requirement: Security automation, scripting, and log analysis.<br />
+        Improvement Needed: Develop Python-based automation and security tools.
+      </span>
+    </div>
+
+    <div>
+      <strong>Networking</strong>
+      <span>
+        Current Skill: IP addressing, DNS, TCP/IP, HTTP, and OSI Model.<br />
+        Industry Requirement: Advanced network troubleshooting and traffic analysis.<br />
+        Improvement Needed: Perform more packet analysis and network investigation labs.
+      </span>
+    </div>
+
+    <div>
+      <strong>Security Tools</strong>
+      <span>
+        Current Skill: Wireshark, Nmap, and Linux fundamentals.<br />
+        Industry Requirement: SIEM monitoring, IDS/IPS analysis, and threat detection.<br />
+        Improvement Needed: Learn Splunk, Security Onion, and SOC workflows.
+      </span>
+    </div>
+
+    <div>
+      <strong>Soft Skills</strong>
+      <span>
+        Current Skill: Communication, teamwork, patience, and responsibility.<br />
+        Industry Requirement: Clear reporting, collaboration, and incident documentation.<br />
+        Improvement Needed: Produce more technical reports and investigation summaries.
+      </span>
+    </div>
+  </div>
+</template>
+
+    <template id="modal-development">
+      <p class="modal-kicker">Career Development Plan</p>
+      <h2 id="modal-title">Roadmap from Student to SOC Analyst</h2>
+      <div class="modal-rule"></div>
+      <img
+        class="modal-image"
+        src="./assets/career-roadmap.png"
+        alt="career-roadmap"
+      />
+      <h3>Core Technical Toolkit</h3>
+      <div class="tool-tags">
+        <span>Kali Linux</span>
+        <span>Wireshark</span>
+        <span>Nmap</span>
+        <span>Python</span>
+        <span>Linux</span>
+        <span>Splunk Basics</span>
+        <span>MITRE ATT&CK</span>
+        <span>GitHub</span>
+      </div>
+      <div class="timeline-list">
+        <div><strong>Now - 3 Months</strong><span>Revise networking, Wireshark, Linux, and Python scripting.</span></div>
+        <div><strong>3 - 6 Months</strong><span>Practice SOC alert triage and write incident report templates.</span></div>
+        <div><strong>6 - 12 Months</strong><span>Prepare CompTIA Security+ or CCNA depending on budget and time.</span></div>
+        <div><strong>By 2028</strong><span>Apply for internship, IT security support, or junior SOC role.</span></div>
+        <div><strong>By 2031</strong><span>Grow into SOC Analyst or Incident Response Analyst with threat hunting skills.</span></div>
+      </div>
+    </template>
+
+    <template id="modal-projects">
+      <p class="modal-kicker">Projects</p>
+      <h2 id="modal-title">Network Scanning Mini Project</h2>
+      <div class="modal-rule"></div>
+      <img
+        class="modal-image"
+        src="./assets/evidence-network-project-real.png"
+        alt="Nmap network scan screenshot"
+      />
+      
+      <p class="modal-lead">
+        This project supports my SOC pathway because network scanning helps identify hosts,
+        open services, ports, and possible exposure points before an attacker abuses them.
+      </p>
+      <div class="modal-grid">
+        <article>
+          <h3>What I Practiced</h3>
+          <ul>
+            <li>Reading scan output and identifying open ports.</li>
+            <li>Connecting services to possible security risks.</li>
+            <li>Writing short findings in a clear technical report format.</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Next Improvement</h3>
+          <p>
+            I want to build a simple Python script that accepts scan results and produces a
+            clean summary for beginner SOC documentation.
+          </p>
+        </article>
+      </div>
+      <hr class="project-divider">
+
+
+<h2>Performance Comparison of AODV and OLSR under Greyhole Attack in MANET</h2>
+
+<div class="modal-rule"></div>
+
+<img
+  class="modal-image"
+  src="./assets/fyp-greyhole.png"
+  alt="AODV and OLSR Greyhole Attack Simulation"
+/>
+
+<p class="modal-lead">
+  This Final Year Project evaluates the performance of AODV and OLSR routing protocols under Greyhole Attack in MANET environments.
+</p>
+
+<div class="modal-grid">
+  <article>
+    <h3>What I Practiced</h3>
+    <ul>
+      <li>NS-2 network simulation.</li>
+      <li>Greyhole attack implementation.</li>
+      <li>Performance metric analysis.</li>
+      <li>AODV and OLSR comparison.</li>
+    </ul>
+  </article>
+
+  <article>
+    <h3>Next Improvement</h3>
+    <p>
+      Enhance the project with intrusion detection techniques to identify malicious nodes automatically.
+    </p>
+  </article>
+</div>
+    </template>
+
+<template id="modal-certificates">
+  <p class="modal-kicker">Evidence of Learning</p>
+  <h2 id="modal-title">Courses, Workshops, and Certificates</h2>
+  <div class="modal-rule"></div>
+
+  <img
+    class="modal-image"
+    src="./assets/ccna-certificate-nazhan.png"
+    alt="CCNA Certificate"
+  />
+
+<p class="modal-lead">
+  This certificate demonstrates my successful completion of the CCNA:
+  Switching, Routing, and Wireless Essentials course through Cisco
+  Networking Academy. Throughout this course, I gained practical
+  knowledge of network switching, routing concepts, VLAN
+  configuration, IP connectivity, wireless networking, and basic
+  network troubleshooting techniques.
+</p>
+
+<div class="tool-tags">
+  <span>CCNA SRWE</span>
+  <span>Routing & Switching</span>
+  <span>VLAN Configuration</span>
+  <span>Wireless Networking</span>
+  <span>Network Troubleshooting</span>
+</div>
+
+<p class="note">
+  Completing this certification strengthened my understanding of
+  enterprise network infrastructure and communication protocols. The
+  knowledge gained from CCNA provides a strong technical foundation
+  for my future career as a SOC Analyst, particularly in network
+  monitoring, packet analysis, traffic investigation, and identifying
+  abnormal network behaviour during security incidents.
+</p>
+
+<p class="note">
+  This certification represents an important milestone in my
+  professional development journey and demonstrates my commitment to
+  continuously improving my networking and cybersecurity knowledge
+  through industry-recognized learning programs.
+</p>
+</template>
+
+<template id="modal-reflection">
+  <p class="modal-kicker">Personal Reflection</p>
+  <h2 id="modal-title">Dream Company: CyberSecurity Malaysia</h2>
+  <div class="modal-rule"></div>
+
+  <img
+    class="modal-image"
+    src="./assets/reflection-company.svg"
+    alt="Reflection graphic about CyberSecurity Malaysia"
+  />
+
+  <div class="question-stack">
+
+    <section>
+      <h3>Why do I want to work for this company?</h3>
+      <p>
+        CyberSecurity Malaysia is my dream company because it plays an important role
+        in strengthening Malaysia's cybersecurity ecosystem. The organization is involved
+        in cyber incident response, digital forensics, awareness programs, and national
+        cybersecurity initiatives. Working there would allow me to contribute to protecting
+        organizations and citizens from cyber threats while continuously learning from
+        experienced professionals.
+      </p>
+    </section>
+
+    <section>
+      <h3>What value can I bring to this company?</h3>
+      <p>
+        I can contribute a positive learning attitude, strong commitment to continuous
+        improvement, and willingness to adapt to new technologies. My background in
+        networking, programming, and cybersecurity fundamentals enables me to support
+        investigations, documentation, and technical analysis while working effectively
+        within a team environment.
+      </p>
+    </section>
+
+    <section>
+      <h3>Why should you hire me?</h3>
+      <p>
+        Although I am still developing professional experience, I am highly motivated,
+        responsible, and eager to learn. I am willing to invest time in certifications,
+        practical training, and hands-on projects to become a valuable cybersecurity
+        professional who contributes positively to organizational goals.
+      </p>
+    </section>
+
+    <section>
+      <h3>What skills make me suitable for this job?</h3>
+      <p>
+        My knowledge of networking, packet analysis using Wireshark, Linux administration,
+        Python scripting, and security fundamentals provides a strong foundation for a
+        SOC Analyst role. These skills support monitoring, investigation, documentation,
+        and problem-solving activities required in cybersecurity operations.
+      </p>
+    </section>
+
+    <section>
+      <h3>What are my strengths and weaknesses?</h3>
+      <p>
+        My strengths include patience, responsibility, curiosity, teamwork, and effective
+        communication. I enjoy learning new technologies and solving technical problems.
+        My main weakness is limited real-world SOC experience. To overcome this, I
+        continuously practice through cybersecurity labs, coursework, and self-learning
+        activities to strengthen my practical skills.
+      </p>
+    </section>
+
+    <section>
+      <h3>Why would a company choose to hire me?</h3>
+      <p>
+        A company would choose to hire me because I am dependable, eager to learn,
+        adaptable, and committed to professional growth. I possess both technical and
+        interpersonal skills that support collaboration and problem-solving. Most
+        importantly, I am willing to continuously improve myself and contribute positively
+        to the organization's cybersecurity objectives.
+      </p>
+    </section>
+
+  </div>
+</template>
+
+    <template id="modal-contact">
+      <p class="modal-kicker">Contact</p>
+      <h2 id="modal-title">Hire Me as a Future SOC Analyst</h2>
+      <div class="modal-rule"></div>
+      <img
+        class="modal-image"
+        src="./assets/contact-nazhan.png"
+        alt="contact-nazhan"
+      />
+      <p class="modal-lead">
+        A company should hire me because I am trainable, ethical, and serious about improving
+        from beginner-level skills into real SOC capability.
+      </p>
+      <div class="contact-list">
+        <a href="tel:+60163792116"> 📞 Call: +60 16-379 2116 </a>
+        <a href="https://wa.me/60163792116">💬 WhatsApp: +60 16-379 2116</a>
+        <a href="mailto:zahanpg2000@gmail.com">📧 Email: zahanpg2000@gmail.com</a>
+        <a href=" "</a>
+      </div>
+      <h3>References Used</h3>
+      <ul class="reference-list">
+        <li><a href="https://www.cisa.gov/careers/work-rolescyber-defense-analyst" target="_blank" rel="noreferrer">CISA Cyber Defense Analyst work role</a></li>
+        <li><a href="https://niccs.cisa.gov/tools/nice-framework" target="_blank" rel="noreferrer">NICE Framework overview</a></li>
+        <li><a href="https://www.cybersecurity.my/portal-main/about-us/home" target="_blank" rel="noreferrer">CyberSecurity Malaysia about page</a></li>
+      </ul>
+    </template>
+
+    <script src="script.js"></script>
+  </body>
+</html>
