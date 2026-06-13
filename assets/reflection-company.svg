@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" role="img" aria-label="Cybersecurity reflection graphic">
+  <rect width="1200" height="680" fill="#eaf5f7"/>
+  <rect x="110" y="110" width="980" height="460" rx="8" fill="#17202b"/>
+  <path d="M600 164 788 240v118c0 126-78 210-188 248-110-38-188-122-188-248V240z" fill="#6fb8d1"/>
+  <path d="M600 218 730 270v82c0 85-50 141-130 171-80-30-130-86-130-171v-82z" fill="#f7f8fb"/>
+  <path d="M545 356 589 400l78-102" fill="none" stroke="#007d82" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="600" y="86" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="900" fill="#17202b">CYBERSECURITY MALAYSIA</text>
+  <text x="600" y="616" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="800" fill="#17202b">Trust | Ethics | Incident Response | Public Safety</text>
+</svg>
